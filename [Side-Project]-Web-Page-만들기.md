@@ -6,13 +6,18 @@
 정적인 웹 페이지를 하나 만들어보기로 결정함.
 </p>
 
+<hr/>
+
 <ul>
 <li>Web의 기본 요소인 HTML과 CSS, Javascript에 대해 정리해놓은 웹 페이지</li>
 <li>HTML로 웹 페이지의 기본 뼈대를 만들고, 추후 CSS로 홈페이지 꾸미기</li>
 <li>Javascript 공부하면서 배운 것들 중 괜찮은 것은 적용해보자.</li>
 </ul>
+<hr/>
+<br/>
 
-2023.04.07 - 금요일 작업일지
-Github를 통해서 웹 호스팅 완료 <br/>
-이제 하단의 url을 통해서 내가 만든 웹 페이지를 외부에서도 들어갈 수 있게됨.
-https://rayched.github.io/My-first-web-project/1.html
+<h4>2023.04.07 - 금요일 작업일지</h4>
+<p>Github를 통해서 웹 호스팅 완료 <br/>
+이제 하단의 url을 통해서 내가 만든 웹 페이지를 외부에서도 들어갈 수 있게됨.<br/>
+<a href="https://rayched.github.io/My-first-web-project/1.html">웹 공부 노트</a>
+</p>
