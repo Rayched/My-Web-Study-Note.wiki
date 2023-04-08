@@ -21,3 +21,9 @@
 이제 하단의 url을 통해서 내가 만든 웹 페이지를 외부에서도 들어갈 수 있게됨.<br/>
 ▶<a href="https://rayched.github.io/My-first-web-project/1.html">웹 공부 노트</a>
 </p>
+<hr/>
+<h4>2023.04.08 - 토요일 작업일지</h4>
+<p>HTML, CSS, Javascript 페이지 별 카테고리 세부화</br>
+Main Home으로 돌아가는 것은 상단의 'Web Page'를 클릭하면 Main Home(index.html)로 돌아가기 때문에<br/>
+별도로 링크를 추가하지는 않았음.
+</p>
