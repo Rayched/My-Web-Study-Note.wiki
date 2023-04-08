@@ -23,7 +23,7 @@
 </p>
 <hr/>
 <h4>2023.04.08 - 토요일 작업일지</h4>
-<p>HTML, CSS, Javascript 페이지 별 카테고리 세부화</br>
+<p>HTML, CSS, Javascript 페이지 별 카테고리 세부화<br/>
 Main Home으로 돌아가는 것은 상단의 'Web Page'를 클릭하면 
 <br/>Main Home(index.html)로 돌아가기 때문에<br/>
 별도로 링크를 추가하지는 않았음.
