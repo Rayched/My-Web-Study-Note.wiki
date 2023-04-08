@@ -19,7 +19,7 @@
 <h4>2023.04.07 - 금요일 작업일지</h4>
 <p>Github를 통해서 웹 호스팅 완료 <br/>
 이제 하단의 url을 통해서 내가 만든 웹 페이지를 외부에서도 들어갈 수 있게됨.<br/>
-▶<a href="https://rayched.github.io/My-first-web-project/1.html">웹 공부 노트</a>
+(웹페이지 도메인은 아직 없기 때문에 해당 프로젝트의 Github repository의 Actions 참조할 것)
 </p>
 <hr/>
 <h4>2023.04.08 - 토요일 작업일지</h4>
