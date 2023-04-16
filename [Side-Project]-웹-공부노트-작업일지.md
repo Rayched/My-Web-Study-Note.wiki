@@ -50,9 +50,8 @@ css의 float 속성으로 레이아웃을 배치할 수 있다는 것을 알게�
 구글링을 해서 나온 강의를 참고해서 내 Web Page의 CSS Style에 반영해봤다. <br/>
 <a href="https://ofcourse.kr/css-course/%EC%88%98%ED%8F%89-%EB%A0%88%EC%9D%B4%EC%95%84%EC%9B%83-%EA%B5%AC%EC%84%B1">▶ ofcourse - css 코스 - 수평 레이아웃 구성</a> <br/><br/>
 추가적으로 HTML, CSS, Javascript 페이지로 넘어가는 HTML 파일을 일일히 수정하기 귀찮아서 <br/>
-전부 다 삭제하고 다시 만들었다. (이거는 내 실수, 코드만 ctrl c+v하면 됐는데 말이다...)
-대략적인 HTML 구조와 CSS 스타일을 완성하고 github에 project를 업데이트했다. <br/>
-</p>
+전부 다 삭제하고 다시 만들었다. (이거는 내 실수, 코드만 ctrl c+v하면 됐는데 말이다...) <br/>
+대략적인 HTML 구조와 CSS 스타일을 완성하고 github에 project를 업데이트했다. </p>
 <hr/>
 <br/>
 <h4>2023.04.16 - 일요일 작업일지</h4>
